@@ -1,17 +1,23 @@
-# foodapp_api
+# Flutter Food Recipe App
 
-A new Flutter project.
+## Screenshots
 
-## Getting Started
+### Home Screen
 
-This project is a starting point for a Flutter application.
+![Home](assets/screenshots/home.png)
 
-A few resources to get you started if this is your first Flutter project:
+### Search Screen
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+![Search](assets/screenshots/search.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Favorite Screen
+
+![Favorite](assets/screenshots/favorite.png)
+
+### Meal Detail Screen
+
+![Detail](assets/screenshots/detail.png)
+
+### About Us Screen
+
+![About](assets/screenshots/about.png)
