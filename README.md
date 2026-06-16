@@ -1,23 +1,26 @@
-# Flutter Food Recipe App
+# Flutter Food App Api
 
-## Screenshots
+🚀 Features
+✅ Home Screen
+✅ Meal Detail Screen
+✅ Favorite Screen
+✅ Search Screen
+✅ Bottom Navigation Bar
+✅ State Management
+✅ About Us Screen
 
-### Home Screen
+🛠 Technologies Used
+Flutter
+Dart
+Material Design
+📂 Project Structure
+lib/
 
-![Home](assets/screenshots/home.png)
+main.dart
+service/
+provider/
+screens/
+models/
 
-### Search Screen
-
-![Search](assets/screenshots/search.png)
-
-### Favorite Screen
-
-![Favorite](assets/screenshots/favorite.png)
-
-### Meal Detail Screen
-
-![Detail](assets/screenshots/detail.png)
-
-### About Us Screen
-
-![About](assets/screenshots/about.png)
+👨‍💻 Developer
+Hong Nunmakara - Flutter Student Project – 2026
